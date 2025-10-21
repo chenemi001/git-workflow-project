@@ -1,13 +1,3 @@
-﻿# Git Workflow Project
-Perfect, Victoria 💡 — we’ll combine both ideas:
-A **Smart Modern Exeat Website** 🏫 (your small project) + a **professional Git branching workflow** to manage it.
-
-Here’s your **README.md** 👇
-You can copy this file into your project root (`git-workflow-project/README.md`) before pushing to GitHub.
-
----
-
-````markdown
 # 🌐 Smart Modern Exeat Website
 
 This project implements a **Smart Modern Exeat Management System** — a digital platform for schools to manage student exeat requests online. The system replaces manual paper-based exeat processes with a modern, secure, and trackable web solution.
@@ -136,10 +126,4 @@ Frontend Developer | App Development Intern @ NNPC
 
 This project is open-source and available under the MIT License.
 
-```
-
----
-
-Would you like me to also include **a sample folder structure** (like `/src`, `/public`, etc.) for the Smart Exeat Website — so it looks more realistic before you push it to GitHub?
-```
 
