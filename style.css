@@ -1,0 +1,128 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #0c0f1a, #0a1224);
+  color: #ffffff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Glow Background */
+.background-glow {
+  position: absolute;
+  top: -20%;
+  left: -20%;
+  width: 140%;
+  height: 140%;
+  background: radial-gradient(circle, #0ff 0%, transparent 70%);
+  filter: blur(150px);
+  z-index: -1;
+  opacity: 0.08;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+  position: sticky;
+  top: 0;
+}
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #00faff;
+}
+nav a {
+  margin-left: 2rem;
+  color: #f1f1f1;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: #00faff;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 7rem 2rem 5rem;
+  background: linear-gradient(145deg, #101828, #0c152a);
+}
+.hero h1 {
+  font-size: 3.5rem;
+  color: #00faff;
+  text-shadow: 0 0 10px #00faff66;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.3rem;
+  color: #cdd6f4;
+  margin-bottom: 2rem;
+}
+.btn {
+  display: inline-block;
+  padding: 0.9rem 2rem;
+  background: linear-gradient(to right, #00faff, #00e0ff);
+  color: #000;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0 15px #00e0ff88;
+  transition: transform 0.3s ease;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Features */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  padding: 5rem 2rem;
+  background: #0a1323;
+}
+.card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(0, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.15);
+}
+.card h2 {
+  color: #00faff;
+  margin-bottom: 0.8rem;
+  font-size: 1.4rem;
+}
+.card p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #000;
+  color: #888;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(0, 255, 255, 0.1);
+}
